@@ -5,13 +5,9 @@
 
     **1.** Created a _[Home Page](https://github.com/abhishekmyadav1304-coder/Business-360/blob/main/Home-Page.pdf)_ fro the user to navigate to different Views in the Dashboard.
 
-    **2.** Conduct a comprehensive comparison between _[market performance and sales targets](https://github.com/KirandeepMarala/Excel-Sales_Analysis/blob/main/Customer%20Performance%20Report.pdf)_
+    **2.** The Images have navigation to their respective Views.
 
-- **Purpose of sales analytics:** Empower businesses to monitor and evaluate their sales activities and performance.
-
-- **Importance of analyzing sales data:** Identify sales patterns and track key performance indicators (KPIs).
-
-- **Role of reports:** Determine effective customer discounts, facilitate negotiations with consumers, and identify potential business expansion opportunities in promising countries.
+- **Values in Millions($):** Values in the Dashboard are in Millions $..
 
 
 ## Finance View :
@@ -20,13 +16,12 @@
 
     **1.** Created a _[Finance Page](https://github.com/abhishekmyadav1304-coder/Business-360/blob/main/Finance-View.pdf)_
   
-   **2.** Create Profit and Loss (P&L) reports by _[Markets](https://github.com/KirandeepMarala/Excel-Sales_Analysis/blob/main/P%26L%20Statement%20by%20Markets.pdf)_
+- **Profit & Loss Statement:** Summary of a company's revenues, expenses, and profits/losses over a given period of time.
 
-- **Purpose of sales analytics:** Evaluation of financial performance, support decision-making, and facilitate communication with stakeholders.
+- **KPI Visuals:** KPI Visuals for Net Sales, Gross Margin % and Net Profit %, compared with their benchmark values(Last Year/Targets).
 
-- **Importance of analyzing Finance data:** Aid in benchmarking against industry peers and previous periods Foundation for budgeting and forecasting.
+- **Top/Bottom Customers by Net Sales:** The two lower visuals give the insights about the Top & Bottom Customers and Products according to their Net Sales contribution.
 
-- **Role of reports:** Align financial planning with strategic goals Instill confidence in the organization's financial outlook.
 
 ## Sales View :
 
@@ -34,63 +29,66 @@
 
     **1.** Created a _[Sales Page](https://github.com/abhishekmyadav1304-coder/Business-360/blob/main/Sales-View.pdf)_
   
-   **2.** Create Profit and Loss (P&L) reports by _[Markets](https://github.com/KirandeepMarala/Excel-Sales_Analysis/blob/main/P%26L%20Statement%20by%20Markets.pdf)_
+- **Customer Performance:** Customer Performance based on their Net Sales, Gross Margin and Gross Margin %.
 
-- **Purpose of sales analytics:** Evaluation of financial performance, support decision-making, and facilitate communication with stakeholders.
+- **Product Performance:** Product Performance based on their Net Sales, Gross Margin and Gross Margin %.
 
-- **Importance of analyzing Finance data:** Aid in benchmarking against industry peers and previous periods Foundation for budgeting and forecasting.
+- **Performance Matrix:** Scatter Plot showing the distribution of Customers according to Gross Margin % and Net Sales. Customers in the Top Right quadrant are having High Gross Margin % and High Net Sales.
 
-- **Role of reports:** Align financial planning with strategic goals Instill confidence in the organization's financial outlook.
+- **Key Metrics by Products:** Donut Charts showing important metrics(Net Sales, Total Post Invoice Deductions, Pre Invoice Deductions, COGS, Gross Margin) Distribution for the specific fiscal year.
+
 
 ## Marketing View :
 
 - **objective:** 
 
-    **1.** Created a _[Sales View](https://github.com/abhishekmyadav1304-coder/Business-360/blob/main/Marketing-View.pdf)_
+    **1.** Created a _[Marketing View](https://github.com/abhishekmyadav1304-coder/Business-360/blob/main/Marketing-View.pdf)_
+
+- **Product Performance:** Product Performance based on their Net Sales, Gross Margin, Gross Margin %, Net Profit and Net Profit %.
+
+- **Region/Market/Customer Performance:** Performance of a Customer distributed by Key metrics. Can be filtered according to its Market or its Region.
+
+- **Performance Matrix with Dual Filters:** Scatter Plot showing the distribution of Customers according to Gross Margin % or Net Profit % & Net Sales. Customers in the Top Right quadrant are very Profitable.
+
+- **Unit Economics:** Insights about the Individual customer's breakdown of Key Metrics(COGS and Gross Margin) in a Donut Chart, and about the Net Profit made after Operational Expenses using a Waterfall chart.
+
   
-   **2.** Create Profit and Loss (P&L) reports by _[Markets](https://github.com/KirandeepMarala/Excel-Sales_Analysis/blob/main/P%26L%20Statement%20by%20Markets.pdf)_
-
-- **Purpose of sales analytics:** Evaluation of financial performance, support decision-making, and facilitate communication with stakeholders.
-
-- **Importance of analyzing Finance data:** Aid in benchmarking against industry peers and previous periods Foundation for budgeting and forecasting.
-
-- **Role of reports:** Align financial planning with strategic goals Instill confidence in the organization's financial outlook.
-
 ## Supply Chain View :
 
 - **objective:** 
 
-    **1.** Created a _[Supply Chain View](https://github.com/abhishekmyadav1304-coder/Business-360/blob/main/Marketing-View.pdf)_
-  
-   **2.** Create Profit and Loss (P&L) reports by _[Markets](https://github.com/KirandeepMarala/Excel-Sales_Analysis/blob/main/P%26L%20Statement%20by%20Markets.pdf)_
+    **1.** Created a _[Supply Chain View](https://github.com/abhishekmyadav1304-coder/Business-360/blob/main/Supply%20Chain-View.pdf)_
 
-- **Purpose of sales analytics:** Evaluation of financial performance, support decision-making, and facilitate communication with stakeholders.
+- **Accuracy/Net Error Trend:** Monthly Distribution of Net Error and Forecast Accuracy (cuurent and last year) using a Line and Clustered Column Chart.
 
-- **Importance of analyzing Finance data:** Aid in benchmarking against industry peers and previous periods Foundation for budgeting and forecasting.
+- **KPI Visuals:** KPI Visuals for Forecast Accuracy, Net Error and ABS Error compared with their benchmark values(Last year).
 
-- **Role of reports:** Align financial planning with strategic goals Instill confidence in the organization's financial outlook.
+- **Key Metrics by Products:** Distribution of Key metrics based on products for the Supply Chain Team.
+
 
 ## Executive View :
 
 - **objective:** 
 
-    **1.** Created a _[Executive View](https://github.com/abhishekmyadav1304-coder/Business-360/blob/main/Executive-View.pdf)_
+    **1.** Created a _[Executive View]([https://github.com/abhishekmyadav1304-coder/Business-360/blob/main/Executive-View.pdf](https://github.com/abhishekmyadav1304-coder/Business-360/blob/main/Executive-View.pdf))_
   
-   **2.** Create Profit and Loss (P&L) reports by _[Markets](https://github.com/KirandeepMarala/Excel-Sales_Analysis/blob/main/P%26L%20Statement%20by%20Markets.pdf)_
+- **KPI Visuals:** KPI Visuals for Forecast Accuracy, Net Sales, Gross Margin % and Net Profit % compared with their benchmark values(Last Year/Targets).
+  
+- **Revenue Distribution by Division and by Channel** using two respective Donut Charts.
 
-- **Purpose of sales analytics:** Evaluation of financial performance, support decision-making, and facilitate communication with stakeholders.
+- **Key Insights by Subzone**
 
-- **Importance of analyzing Finance data:** Aid in benchmarking against industry peers and previous periods Foundation for budgeting and forecasting.
-
-- **Role of reports:** Align financial planning with strategic goals Instill confidence in the organization's financial outlook.
-
+- **Yearly Trend of Net Sales, Gross Margin %, Net Profit % and PC Market Share %** using a Line and Clustered Colmun Chart.
 
 
 ## Technical & Soft Skills:
+- [x]	Used MySQL Database to load and retrieve the data.
+- [x]	Skills to generate a date table using Power Query.	
 - [x]	Proficiency in ETL methodology (Extract, Transform, Load).
-- [x]	Skills to generate a date table using Power Query.
+- [x]	Using different visuals to represent Key Insights.
+- [x]	Establishing data model relationships in Model View.
 - [x]	Ability to derive fiscal months and quarters.
-- [x]	Establishing data model relationships with Power Pivot.
+- [x]	Optimized the size of the file using DAX Studio.
 - [x]	Proficiency in incorporating supplementary data into an existing data model.
 - [x]	Utilizing DAX to create calculated columns.
 
@@ -98,4 +96,4 @@
 - [x]	Refined understanding of Sales & Finance Reports
 - [x]	Designing user-centric reports with empathy in mind.
 - [x]	Optimization of report generation through meticulous fine-tuning.
-- [x]	Developing a systematic approach to devising a report building plan.
+- [x]	Stakeholder Management and manageing their requirement.
